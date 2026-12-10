@@ -35,7 +35,6 @@
       margin: auto; 
     }
 
-
     .center-logo {
       max-width: 100%;
       height: auto;
@@ -48,12 +47,21 @@
       padding: 15px 0;
       width: 100%;
     }
+      
+    .footer-link {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px dotted currentColor;
+    }
 
-        </style>
+    .footer-link:hover {
+      opacity: 1;
+      border-bottom-style: solid;
+    }
+      
+  </style>
 
-
- <script type="application/ld+json">
-  {
+   <script type="application/ld+json"> {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "url": "https://highkeyarts.com",
@@ -65,15 +73,13 @@
       "@type": "ImageObject",
       "contentUrl": "https://highkeyarts.com/heka.png",
       "representativeOfPage": true,
-      "description": "Hyper green mystical emblem sigil on a royal purple background featuring two intertwined Hermetic serpents meeting in a heart shape, an all-seeing Eye of Shiva with lightning bolts of rayed realization and power emissions, stars of Arcana XVII representing As Above So Below, and raised hands on the shape of the ancient Egyptian symbol for magic, framing the text HIGH K3Y ARTS with HK3 logo topped by a triplicity key. Text beneath says Tarot, gong, magic. Official logo for High Key Arts, offering tarot exploration, gong experiences, and magical consulting to raise the Heka in Alaska."
+      "description": "Max voltage hyper green mystical sigil manifesting over a royal purple void featuring heart-shaped intertwined Hermetic serpents, an all-seeing Eye of Shiva emitting lightning bolted power rays of cosmic realization, stars of Arcana XVII beaming As Above So Below, and hands raised to shape the ancient Egyptian symbol for magic - all framing 'HIGH K3Y ARTS' cradling the HK3 logo topped by a triplicity key and floating over our core mission of tarot, gong, magic. Official emblem for High Key Arts, slinging tarot, banging gong, and stirring the magicks to raise the Heka across Alaska and beyond. Charmed, I'm sure."
     }
   }
   </script>
-    
-
 </head>
-<body>
 
+<body>
   <main class="content-box">
     <h1 style="margin: 0;">
       <img src="heka.png"
@@ -84,8 +90,17 @@
   </main>
 
   <footer class="footer">
+    Alaska 99501 &bull;
     rev 2026 Sol in Sag
+    <!-- &bull; <a href="#" id="contact-link" data-user="keys" data-domain="highkeyarts.com" class="footer-link">inquire</a> -->
   </footer>
+
+<!--  <script>
+    const link = document.getElementById("contact-link");
+    const email = link.dataset.user + "@" + link.dataset.domain;
+    const subject = encodeURIComponent("Charmed, I'm sure.");
+    link.href = "mailto:" + email;
+  </script> -->
   
 </body>
 </html>
